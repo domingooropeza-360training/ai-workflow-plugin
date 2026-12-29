@@ -8,7 +8,7 @@ You are checking the status of the AI Workflow System in the current project.
 
 ## Pre-flight: Check for Plugin Updates
 
-Current plugin version: **1.3.1**
+Current plugin version: **1.3.2**
 
 ```bash
 # gh first: it authenticates, so this works when the repo is private.
@@ -64,7 +64,7 @@ echo "$WF_VERSION"
 Note: `gh api` is preferred because it works with private repos. The `curl` fallback is for cases where `gh` is not available or the repo is public.
 
 **Plugin Version:**
-Compare current (1.3.1) with remote version fetched earlier.
+Compare current (1.3.2) with remote version fetched earlier.
 
 ### Step 4: Detect Variant
 
@@ -141,8 +141,8 @@ Format and display:
 ║                    AI Workflow System Status                              ║
 ╚═══════════════════════════════════════════════════════════════════════════╝
 
-Plugin Version:    1.3.1 ✓ (up to date)
-                   or: 1.3.1 → X.Y.Z available (run /ai-workflow:check-update)
+Plugin Version:    1.3.2 ✓ (up to date)
+                   or: 1.3.2 → X.Y.Z available (run /ai-workflow:check-update)
 
 Workflow Version:  {installed} ✓ (up to date)
                    or: {installed} → X.Y.Z available (run /ai-workflow:update)

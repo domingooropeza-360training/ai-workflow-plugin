@@ -1,6 +1,41 @@
 # Changelog
 
-All notable changes to the Claude Workflow Plugin will be documented in this file.
+All notable changes to the AI Workflow Plugin will be documented in this file.
+
+## [1.3.2] - 2026-12-28
+
+The plugin is renamed from `claude-workflow` to `ai-workflow`, moves to a new maintainer and
+GitHub organization, and now supports GitHub Copilot CLI in addition to Claude Code.
+
+### Added
+- **GitHub Copilot CLI support**, alongside Claude Code (which is unchanged). Copilot CLI reads the
+  same `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`, so one package serves both
+  clients. The README documents `copilot plugin marketplace add`, `copilot plugin install` and
+  `copilot --plugin-dir`.
+- A "Client Compatibility" section in `/ai-workflow:setup` and `/ai-workflow:update`: ask questions
+  with `AskUserQuestion` in Claude Code or `ask_user` in Copilot CLI, and adapt shell snippets to
+  the available shell (bash, or PowerShell on Windows).
+
+### Changed
+- The plugin and workflow system are renamed `claude-workflow` → `ai-workflow`.
+  Commands are now `/ai-workflow:setup`, `/ai-workflow:update`, `/ai-workflow:status`,
+  `/ai-workflow:check-update` and `/ai-workflow:variants`. Reinstall with
+  `/plugin install ai-workflow@domingooropeza-360training-workflows`.
+- The marketplace is now named `domingooropeza-360training-workflows`.
+- The GitHub organization is now `domingooropeza-360training`; the plugin repository is
+  `domingooropeza-360training/ai-workflow-plugin` and the workflow system repository is
+  `domingooropeza-360training/ai-workflow`.
+- Maintainer and support contact is now Domingo Oropeza (domingo.oropeza@360training.com). Johann
+  Beukes remains credited as the original creator.
+- Compatible with Workflow System v2.4.1 (was v2.4.0).
+- The `workflow-setup` agent declares `model: [haiku, claude-haiku-4.5]` so Copilot CLI can resolve
+  a Haiku model. Verified in Copilot CLI only; Claude Code behaviour with a list is untested.
+- README wording generalised from "Claude Code" to "AI coding agent" where it applies to both
+  clients; the update and status boxes were realigned for the longer command names.
+
+### Note
+- Entries below this one keep the `claude-workflow` names that applied when they were released,
+  except their `/plugin update|install` lines, which use the current plugin and marketplace names.
 
 ## [1.3.1] - 2026-08-25
 

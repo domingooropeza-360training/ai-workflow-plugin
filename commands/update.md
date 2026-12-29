@@ -14,7 +14,7 @@ This plugin runs in Claude Code and GitHub Copilot CLI. Ask the user questions w
 
 Before starting, check if a newer version of this plugin is available.
 
-Current plugin version: **1.3.1**
+Current plugin version: **1.3.2**
 
 ```bash
 # gh first: it authenticates, so this works when the repo is private.
@@ -29,7 +29,7 @@ echo "Remote version: $REMOTE_VERSION"
 If a newer version is available, display:
 ```
 ╭────────────────────────────────────────────────────────────────────────╮
-│  ⚠ Plugin update available: 1.3.1 → {remote_version}                   │
+│  ⚠ Plugin update available: 1.3.2 → {remote_version}                   │
 │                                                                        │
 │  The plugin itself has updates. To get new plugin features:            │
 │  /plugin update ai-workflow@domingooropeza-360training-workflows       │

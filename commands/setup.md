@@ -14,7 +14,7 @@ This plugin runs in Claude Code and GitHub Copilot CLI. Ask the user questions w
 
 Before starting setup, check if a newer version of this plugin is available.
 
-Current plugin version: **1.3.1**
+Current plugin version: **1.3.2**
 
 ```bash
 # gh first: it authenticates, so this works when the repo is private.
@@ -29,7 +29,7 @@ echo "Remote version: $REMOTE_VERSION"
 If a newer version is available, display:
 ```
 ╭────────────────────────────────────────────────────────────────────────╮
-│  ℹ Plugin update available: 1.3.1 → {remote_version}                   │
+│  ℹ Plugin update available: 1.3.2 → {remote_version}                   │
 │  Run: /plugin update ai-workflow@domingooropeza-360training-workflows  │
 │  Continuing with setup...                                              │
 ╰────────────────────────────────────────────────────────────────────────╯
@@ -397,7 +397,7 @@ reconstruct a `variants/<name>/` folder containing only the variant's own files,
 ```json
 {
   "schemaVersion": 1,
-  "generatedBy": "ai-workflow-plugin 1.3.1",
+  "generatedBy": "ai-workflow-plugin 1.3.2",
   "baseVersion": "{contents of /tmp/ai-workflow-setup/base/VERSION}",
   "installedAt": "{ISO-8601 date}",
   "variant": {

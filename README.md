@@ -10,7 +10,7 @@ for all maintenance, customization, and support of this codebase.
 
 | | |
 |---|---|
-| **Version** | Plugin v1.3.1 — Compatible with Workflow System v2.4.0 |
+| **Version** | Plugin v1.3.2 — Compatible with Workflow System v2.4.1 |
 | **Maintainer / Support Contact** | Domingo Oropeza (domingo.oropeza@360training.com) |
 | **Original Creator** | Johann Beukes (johann@red-blue.ai) — Attribution only, not for support |
 | **License** | Apache 2.0 — See LICENSE and NOTICE files |
@@ -24,7 +24,7 @@ See the LICENSE file for complete terms.
 
 # AI Workflow Plugin
 
-![Plugin](https://img.shields.io/badge/Plugin-1.3.1-green) ![Workflow System](https://img.shields.io/badge/Workflow_System-2.4.0-blue) ![License](https://img.shields.io/badge/License-Apache_2.0-yellow)
+![Plugin](https://img.shields.io/badge/Plugin-1.3.2-green) ![Workflow System](https://img.shields.io/badge/Workflow_System-2.4.1-blue) ![License](https://img.shields.io/badge/License-Apache_2.0-yellow)
 
 An AI coding agent plugin for **Claude Code** and **GitHub Copilot CLI** that sets up and manages the AI Workflow System in your projects. This plugin acts as an installer - it fetches the workflow system from GitHub and configures it in your target project.
 
@@ -472,7 +472,7 @@ AI coding agent Plugin System (Claude Code / GitHub Copilot CLI)
 ┌────────────────────────────────────────────┐
 │   ai-workflow plugin                       │  ← Installed in your AI coding agent
 │   (installer/manager)                      │
-│   Version: 1.3.1                           │
+│   Version: 1.3.2                           │
 └────────────────────────────────────────────┘
          │
          │ Fetches from GitHub
@@ -509,7 +509,7 @@ manifest. `/SubmitVariant` builds the repo-shaped folder on demand and removes i
 ### Version Checking
 
 The plugin checks for updates by fetching the remote `plugin.json`:
-- Compares local version (1.3.1) with remote version
+- Compares local version (1.3.2) with remote version
 - Notifies if update available
 - Provides update instructions
 
@@ -606,7 +606,7 @@ content, so removing it is your call once you have confirmed the merge. Verify w
 
 ```
 ai-workflow-plugin/├── .claude-plugin/
-│   ├── plugin.json      # Plugin manifest (version 1.3.1)
+│   ├── plugin.json      # Plugin manifest (version 1.3.2)
 │   └── marketplace.json # Marketplace config
 ├── commands/
 │   ├── setup.md         # Main setup command

@@ -10,7 +10,7 @@ You are listing the available variants for the AI Workflow System.
 
 ### Step 1: Check for Plugin Updates
 
-Current plugin version: **1.3.1**
+Current plugin version: **1.3.2**
 
 ```bash
 # gh first: it authenticates, so this works when the repo is private.
@@ -23,7 +23,7 @@ REMOTE_VERSION=$(printf '%s' "$PLUGIN_JSON" | grep -o '"version": "[^"]*"' | cut
 
 If a newer version is available, briefly note it:
 ```
-ℹ Plugin update available (1.3.1 → X.Y.Z). Run /ai-workflow:check-update for details.
+ℹ Plugin update available (1.3.2 → X.Y.Z). Run /ai-workflow:check-update for details.
 ```
 
 ### Step 2: Fetch Variant Information

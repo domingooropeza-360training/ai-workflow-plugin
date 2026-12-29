@@ -12,7 +12,7 @@ You are checking if there's a newer version of the AI Workflow plugin available.
 
 The current plugin version is defined in the plugin configuration. Read and remember it.
 
-Current plugin version: **1.3.1**
+Current plugin version: **1.3.2**
 
 ### Step 2: Fetch Remote Version
 
@@ -29,7 +29,7 @@ Parse the JSON response to extract the `version` field.
 
 ### Step 3: Compare Versions
 
-Compare the current version (1.3.1) with the remote version.
+Compare the current version (1.3.2) with the remote version.
 
 - If remote version > current version: Update is available
 - If remote version = current version: Plugin is up to date
@@ -43,7 +43,7 @@ Compare the current version (1.3.1) with the remote version.
 ╔════════════════════════════════════════════════════════════════════════╗
 ║  Plugin Update Available!                                              ║
 ║                                                                        ║
-║  Current version: 1.3.1                                                ║
+║  Current version: 1.3.2                                                ║
 ║  Latest version:  X.Y.Z                                                ║
 ║                                                                        ║
 ║  To update, run:                                                       ║
@@ -57,13 +57,13 @@ Compare the current version (1.3.1) with the remote version.
 
 **If up to date:**
 ```
-✓ AI Workflow plugin is up to date (version 1.3.1)
+✓ AI Workflow plugin is up to date (version 1.3.2)
 ```
 
 **If network error:**
 ```
 ⚠ Could not check for updates. Check your network connection.
-  Current version: 1.3.1
+  Current version: 1.3.2
 ```
 
 ## What's New Section
